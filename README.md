@@ -177,3 +177,38 @@ https://moz.com/beginners-guide-to-seo
 **Keyword.com:** https://keyword.com/
 
 **Seobility:** https://www.seobility.net/en/
+
+
+### Subdomains vs subdirectories
+
+If your blog lives at `blog.example.com` rather than `example.com/blog/`,
+it can still contribute to discovery and relevance through useful content and
+contextual links to related pages on your main site. There is no published
+formula guaranteeing that a subdomain's backlinks will automatically improve
+the rankings of every page on its parent domain.
+
+Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+recommends choosing the URL structure that fits the business. Its
+[ranking systems guide](https://developers.google.com/search/docs/ranking/ranking-systems-guide)
+explains that ranking primarily evaluates individual pages, with some
+site-wide signals also contributing. PageRank analyses links; third-party
+domain authority scores are not a direct measure of Google's ranking systems.
+
+**Which structure should you choose?**
+
+- Use a subdirectory when the blog is part of the same product, audience and
+  navigation, and keeping it under one host simplifies maintenance.
+- Use a subdomain when independent infrastructure or a distinct service makes
+  that arrangement easier to operate. It is not inherently an SEO penalty.
+- In either case, connect related pages with descriptive,
+  [crawlable links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable).
+  Keep important URLs indexable and include canonical URLs in the appropriate
+  sitemap.
+
+If the blog already has indexed URLs, don't migrate solely for a promised
+authority boost. If a move is justified, map old URLs to equivalent new pages,
+use permanent redirects, update internal links and sitemaps, and monitor
+traffic and indexing using [Google's site migration guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes).
+
+For a new blog that shares the main site's navigation and audience, a
+subdirectory is a reasonable default if the hosting architecture supports it.
